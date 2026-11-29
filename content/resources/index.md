@@ -25,3 +25,5 @@ rainbow = true
 - [To code well, avoid blunders](https://www.seangoedecke.com/to-code-well-avoid-blunders/ "2026-11-23")
 
 - [Build the Workshop Before the Software Factory — Armin Ronacher, Earendil - YouTube](https://www.youtube.com/watch?v=JNexz3Tbiu8 "2026-11-25")
+
+- [Undiscovered Mountains — Hue](https://hue.run/undiscovered-mountains "2026-11-29")
