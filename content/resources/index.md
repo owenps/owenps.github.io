@@ -27,3 +27,5 @@ rainbow = true
 - [Build the Workshop Before the Software Factory — Armin Ronacher, Earendil - YouTube](https://www.youtube.com/watch?v=JNexz3Tbiu8 "2026-11-25")
 
 - [Undiscovered Mountains — Hue](https://hue.run/undiscovered-mountains "2026-11-29")
+
+- [Learn Building Modern Go applications | Three Dots Labs blog](https://threedots.tech/ "2026-12-01")
