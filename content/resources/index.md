@@ -29,3 +29,5 @@ rainbow = true
 - [Undiscovered Mountains — Hue](https://hue.run/undiscovered-mountains "2026-11-29")
 
 - [Learn Building Modern Go applications | Three Dots Labs blog](https://threedots.tech/ "2026-12-01")
+
+- [Refactoring UI - Book](https://online.fliphtml5.com/uejlb/wnsd/#p=1 "2026-12-07")
